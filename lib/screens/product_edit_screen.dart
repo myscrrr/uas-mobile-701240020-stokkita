@@ -200,8 +200,9 @@ class _ProductEditScreenState extends State<ProductEditScreen> {
               required: true,
             ),
 
-            DropdownButtonFormField<int>(
-              value: _selectedCategory,
+           DropdownButtonFormField<int>(
+  key: ValueKey(_selectedCategory),
+  initialValue: _selectedCategory,
               decoration: const InputDecoration(
                 labelText: 'Kategori',
                 border: OutlineInputBorder(),

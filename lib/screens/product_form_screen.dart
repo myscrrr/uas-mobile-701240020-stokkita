@@ -51,6 +51,9 @@ class _ProductFormScreenState extends State<ProductFormScreen> {
 Future<void> _addCategory() async {
   final controller = TextEditingController();
 
+  final categoryProvider = context.read<CategoryProvider>();
+  final messenger = ScaffoldMessenger.of(context);
+
   final name = await showDialog<String>(
     context: context,
     builder: (dialogContext) {
@@ -83,14 +86,15 @@ Future<void> _addCategory() async {
 
   controller.dispose();
 
+  if (!mounted) return;
   if (name == null || name.trim().isEmpty) return;
 
   try {
-    await context.read<CategoryProvider>().addCategory(name.trim());
+    await categoryProvider.addCategory(name.trim());
 
     if (!mounted) return;
 
-    final categories = context.read<CategoryProvider>().categories;
+    final categories = categoryProvider.categories;
 
     final newCategory = categories.firstWhere(
       (category) =>
@@ -101,13 +105,13 @@ Future<void> _addCategory() async {
       _selectedCategory = newCategory.id;
     });
 
-    ScaffoldMessenger.of(context).showSnackBar(
+    messenger.showSnackBar(
       const SnackBar(content: Text('Kategori berhasil ditambahkan')),
     );
   } catch (e) {
     if (!mounted) return;
 
-    ScaffoldMessenger.of(context).showSnackBar(
+    messenger.showSnackBar(
       SnackBar(content: Text('Gagal menambahkan kategori: $e')),
     );
   }
@@ -241,8 +245,9 @@ Future<void> _saveProduct() async {
   crossAxisAlignment: CrossAxisAlignment.start,
   children: [
     Expanded(
-      child: DropdownButtonFormField<int>(
-        value: _selectedCategory,
+      child:DropdownButtonFormField<int>(
+  key: ValueKey(_selectedCategory),
+  initialValue: _selectedCategory,
         decoration: const InputDecoration(
           labelText: 'Kategori',
           border: OutlineInputBorder(),
