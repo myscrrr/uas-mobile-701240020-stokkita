@@ -76,7 +76,7 @@ lib/
 ![Detail Produk](04-DetailProduk.jpg)
 
 ### 5. Manajemen Stok
-![Manajemen Stok](05-Manajemen Stok.jpg)
+![Manajemen Stok](05-RiwayatStok.jpg)
 
 ### 6. Riwayat Stok
 ![Riwayat Stok](06-RiwayatStok.jpg)
