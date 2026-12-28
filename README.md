@@ -116,7 +116,7 @@ build/app/outputs/flutter-apk/app-release.apk
 
 - **Repository GitHub:** https://github.com/myscrrr/uas-mobile-701240020-stokkita
 - **APK Release:** [Download StokKita v1.0.0](https://github.com/myscrrr/uas-mobile-701240020-stokkita/releases/tag/v1.0.0)
-- **Video Presentasi:** Akan ditambahkan.
+- **Video Presentasi:** [Watch Video Presentasi StokKita](https://drive.google.com/file/d/1rUsYDVOYzJ54lAsPovbJPnP947Oc-2xy/view?usp=drivesdk)
 
 ## Penutup
 
