@@ -1,17 +1,123 @@
-# stok
+ 
+# StokKita
 
-A new Flutter project.
+**Aplikasi Pengelolaan Stok Barang Toko Pakaian Berbasis Mobile**
 
-## Getting Started
+StokKita merupakan aplikasi mobile yang dikembangkan untuk membantu pengelolaan persediaan barang pada toko pakaian. Aplikasi ini memudahkan pengguna dalam mencatat produk, mengelola stok masuk dan keluar, serta memantau riwayat perubahan stok.
 
-This project is a starting point for a Flutter application.
+## Identitas Pengembang
 
-A few resources to get you started if this is your first Flutter project:
+| Keterangan | Informasi |
+|---|---|
+| Nama | Akbar Ramadhan |
+| NIM | 701240020 |
+| Kelas | 5A |
+| Program Studi | Sistem Informasi |
+| Universitas | UIN Sultan Thaha Saifuddin Jambi |
+| Mata Kuliah | Pemrograman Mobile |
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Fitur Aplikasi
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- **Dashboard:** Menampilkan ringkasan jumlah produk, total stok, stok menipis, dan kategori.
+- **Manajemen Produk:** Menambahkan, melihat, mengubah, dan menghapus produk.
+- **Kategori Produk:** Mengelompokkan produk berdasarkan kategori.
+- **Pencarian Produk:** Mencari produk berdasarkan nama.
+- **Filter Kategori:** Menampilkan produk berdasarkan kategori.
+- **Stok Masuk:** Mencatat penambahan persediaan barang.
+- **Stok Keluar:** Mencatat pengurangan persediaan barang.
+- **Riwayat Stok:** Melihat catatan perubahan stok.
+- **Penyimpanan Lokal:** Menyimpan data menggunakan SQLite.
+
+## Teknologi yang Digunakan
+
+- Flutter
+- Dart
+- SQLite
+- Provider
+- Material UI
+- Android Studio
+- Visual Studio Code
+
+## Struktur Folder
+
+```text
+lib/
+├── database/
+│   └── database_helper.dart
+├── models/
+│   ├── category.dart
+│   ├── product.dart
+│   └── product_variant.dart
+├── providers/
+│   ├── category_provider.dart
+│   └── product_provider.dart
+├── screens/
+│   ├── product_screens.dart
+│   ├── product_form_screen.dart
+│   ├── product_detail_screen.dart
+│   ├── product_edit_screen.dart
+│   ├── stock_screen.dart
+│   └── stock_history_screen.dart
+└── main.dart
+```
+
+## Screenshot Aplikasi
+
+Screenshot tampilan aplikasi akan ditambahkan pada bagian ini.
+
+1. Dashboard
+2. Daftar Produk
+3. Form Tambah Produk
+4. Detail Produk
+5. Pengelolaan Stok dan Riwayat Stok
+
+## Cara Menjalankan Aplikasi
+
+1. Pastikan Flutter SDK dan Dart sudah terpasang.
+2. Clone repository:
+
+```bash
+git clone https://github.com/myscrrr/uas-mobile-701240020-stokkita.git
+```
+
+3. Masuk ke direktori project:
+
+```bash
+cd uas-mobile-701240020-stokkita
+```
+
+4. Install dependencies:
+
+```bash
+flutter pub get
+```
+
+5. Jalankan aplikasi:
+
+```bash
+flutter run
+```
+
+## Build APK
+
+Untuk membuat APK release, jalankan:
+
+```bash
+flutter build apk --release
+```
+
+File APK akan tersedia di:
+
+```text
+build/app/outputs/flutter-apk/app-release.apk
+```
+
+## Link Pengumpulan
+
+- **Repository GitHub:** https://github.com/myscrrr/uas-mobile-701240020-stokkita
+- **APK Release:** Akan ditambahkan.
+- **Video Presentasi:** Akan ditambahkan.
+
+## Penutup
+
+StokKita dikembangkan sebagai proyek Ujian Akhir Semester mata kuliah Pemrograman Mobile. Aplikasi ini diharapkan dapat membantu proses pencatatan dan pengelolaan persediaan barang pada toko pakaian agar lebih terorganisir.
