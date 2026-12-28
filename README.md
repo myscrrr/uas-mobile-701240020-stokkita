@@ -61,15 +61,28 @@ lib/
 └── main.dart
 ```
 
-## Screenshot Aplikasi
+## Screenshots
 
-Screenshot tampilan aplikasi akan ditambahkan pada bagian ini.
+### 1. Dashboard
+![Dashboard](01-Dashboard.jpg)
 
-1. Dashboard
-2. Daftar Produk
-3. Form Tambah Produk
-4. Detail Produk
-5. Pengelolaan Stok dan Riwayat Stok
+### 2. Daftar Produk
+![Daftar Produk](02-DaftarProduk.jpg)
+
+### 3. Tambah Produk
+![Tambah Produk](03-TambahProduk.jpg)
+
+### 4. Detail Produk
+![Detail Produk](04-DetailProduk.jpg)
+
+### 5. Manajemen Stok
+![Manajemen Stok](05-Manajemen Stok.jpg)
+
+### 6. Riwayat Stok
+![Riwayat Stok](06-RiwayatStok.jpg)
+
+### 7. Edit Produk
+![Edit Produk](07-EditProduk.jpg)
 
 ## Cara Menjalankan Aplikasi
 
